@@ -105,7 +105,6 @@ We specialize in delivering high-performance solutions across:
 ---
 
 <br/>
-
 ## ◈ Our Team
 
 <div align="center">
@@ -113,24 +112,33 @@ We specialize in delivering high-performance solutions across:
 <table>
   <tr>
     <td align="center" width="50%">
-      <br/>
+      <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="64"/>
+      <br/><br/>
       <b>🧠 Nada Mohamed Ahmed</b>
+      <br/>
+      <sub>🤖 AI Engineer &nbsp;|&nbsp; 🚀 Co-Founder</sub>
       <br/><br/>
-      <sub>AI Engineer & Co-Founder</sub>
-      <br/><br/>
+      <img src="https://img.shields.io/badge/Machine_Learning-7c3aed?style=flat-square&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Deep_Learning-302b63?style=flat-square&logoColor=white"/>
     </td>
     <td align="center" width="50%">
-      <br/>
+      <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="64"/>
+      <br/><br/>
       <b>🧠 Mohamed Walid Osman</b>
+      <br/>
+      <sub>🤖 AI Engineer &nbsp;|&nbsp; 🚀 Co-Founder</sub>
       <br/><br/>
-      <sub>AI Engineer & Co-Founder</sub>
-      <br/><br/>
+      <img src="https://img.shields.io/badge/Computer_Vision-7c3aed?style=flat-square&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NLP-302b63?style=flat-square&logoColor=white"/>
     </td>
   </tr>
 </table>
 
-*United by a singular obsession — building AI that matters.*
+<br/>
 
+*✨ United by a singular obsession — building AI that matters. ✨*
+
+</div>
 </div>
 
 <br/>
