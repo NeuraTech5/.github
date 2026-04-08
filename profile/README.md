@@ -8,7 +8,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=NeuraTech&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=BraiNova&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
 &nbsp;
 [![Email](https://img.shields.io/badge/Contact_Us-neuratech.team5%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neuratech.team5@gmail.com)
 
@@ -18,7 +18,7 @@
 
 <br/>
 
-## ◈ About NeuraTech
+## ◈ About BraiNova
 
 <img align="right" width="340" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDVka3B6dTgxaXcwdGxodGhtZGpzbjZmc2VlZHhqYmlkd2I2cTNkMSZlcD12MV9pbnRlcm5hbGdfZ2lmX2J5X2lkJmN0PWc/LaVp0AyqR5bGsC5Kur/giphy.gif"/>
 
