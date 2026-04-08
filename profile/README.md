@@ -87,10 +87,12 @@ We specialize in delivering high-performance solutions across:
 ### Web & Backend
 ![Flask](https://img.shields.io/badge/Flask-0f0c29?style=for-the-badge&logo=flask&logoColor=a78bfa)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0f0c29?style=for-the-badge&logo=dotnet&logoColor=a78bfa)
+![Node.js](https://img.shields.io/badge/Node.js-0f0c29?style=for-the-badge&logo=nodedotjs&logoColor=a78bfa)
 
 ### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-0f0c29?style=for-the-badge&logo=mysql&logoColor=a78bfa)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-0f0c29?style=for-the-badge&logo=microsoftsqlserver&logoColor=a78bfa)
+![MongoDB](https://img.shields.io/badge/MongoDB-0f0c29?style=for-the-badge&logo=mongodb&logoColor=a78bfa)
 
 ### Tools & DevOps
 ![Git](https://img.shields.io/badge/Git-0f0c29?style=for-the-badge&logo=git&logoColor=a78bfa)
