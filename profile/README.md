@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=NeuraTech&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Transforming%20Ideas%20Into%20Intelligence&descSize=22&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=BraiNova&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Transforming%20Ideas%20Into%20Intelligence&descSize=22&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=BraiNova&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
 &nbsp;
-[![Email](https://img.shields.io/badge/Contact_Us-neuratech.team5%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neuratech.team5@gmail.com)
+[![Email](https://img.shields.io/badge/Contact_Us-brainova720%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brainova720@gmail.com)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <img align="right" width="340" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDVka3B6dTgxaXcwdGxodGhtZGpzbjZmc2VlZHhqYmlkd2I2cTNkMSZlcD12MV9pbnRlcm5hbGdfZ2lmX2J5X2lkJmN0PWc/LaVp0AyqR5bGsC5Kur/giphy.gif"/>
 
-**NeuraTech** is a cutting-edge AI startup engineering the next generation of intelligent systems. We sit at the intersection of research and real-world application — turning complex data into decisive action, and abstract algorithms into tangible value.
+**BraiNova** is a cutting-edge AI startup engineering the next generation of intelligent systems. We sit at the intersection of research and real-world application — turning complex data into decisive action, and abstract algorithms into tangible value.
 
 We specialize in delivering high-performance solutions across:
 
@@ -125,7 +125,7 @@ We specialize in delivering high-performance solutions across:
 ```
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║    At NeuraTech, we envision a world where artificial            ║
+║    At BraiNova, we envision a world where artificial             ║
 ║    intelligence is not a privilege — it's a foundation.          ║
 ║                                                                  ║
 ║    Our mission is to engineer intelligent systems that           ║
@@ -153,7 +153,7 @@ We specialize in delivering high-performance solutions across:
 
 <div align="center">
 
-🚀 &nbsp;**NeuraTech is just getting started.**
+🚀 &nbsp;**BraiNova is just getting started.**
 
 </div>
 
@@ -179,7 +179,7 @@ Stay tuned as we push the boundaries of what's computationally possible.
 
 <br/>
 
-[![Email](https://img.shields.io/badge/📧_Reach_Out-neuratech.team5%40gmail.com-7c3aed?style=for-the-badge)](mailto:neuratech.team5@gmail.com)
+[![Email](https://img.shields.io/badge/📧_Reach_Out-brainova720%40gmail.com-7c3aed?style=for-the-badge)](mailto:brainova720@gmail.com)
 
 <br/>
 
@@ -190,6 +190,6 @@ Stay tuned as we push the boundaries of what's computationally possible.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=NeuraTech%20©%202025&fontSize=20&fontColor=a78bfa&fontAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=BraiNova%20©%202025&fontSize=20&fontColor=a78bfa&fontAlignY=65&animation=fadeIn" width="100%"/>
 
 </div>
